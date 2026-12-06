@@ -1,0 +1,15 @@
+# Python environment
+.venv/
+__pycache__/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# MLflow generated storage
+mlruns/
+mlartifacts/
+mlflow.db
+mlflow.db-*
+
+# Environment variables
+.env
