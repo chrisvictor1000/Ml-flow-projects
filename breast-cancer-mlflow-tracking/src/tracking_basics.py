@@ -43,3 +43,16 @@ with mlflow.start_run(run_name='tracking-practice') as run:
 
     #Upload the file to the artifact store
     mlflow.log_artifact(str(artifact))
+
+
+# lets retrieve a completed run from the tracking server 
+saved_run = mlflow.get_run(run.info.run_id)
+
+# access the stored metadata 
+print(saved_run.info.status)
+
+
+# retrieve the logged parameters and metrics 
+print(saved_run.data.params)
+print(saved_run.data.metrics)
+print(saved_run.data.tags)
