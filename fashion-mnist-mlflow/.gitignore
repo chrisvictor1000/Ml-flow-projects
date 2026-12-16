@@ -1,0 +1,22 @@
+# Python environment and cache
+
+.venv/
+__pycache_/
+.ipynb_checkpoints/
+.pytest_cache/
+
+
+# MLflow generated storage
+
+mlruns/
+mlartifacts/
+mlflow.db
+mlflow.db-*
+
+
+# Downloaded datasets
+data/*
+!data/README.md
+
+# Environment variables
+.env
