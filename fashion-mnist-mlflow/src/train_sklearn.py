@@ -2,6 +2,7 @@ import time
 import mlflow
 import mlflow.sklearn 
 import matplotlib.pyplot as plt 
+from pathlib import Path
 
 
 from mlflow.models import infer_signature
@@ -107,6 +108,17 @@ for run_name, model in experiments.items():
             input_example=X_train[:5],
             skops_trusted_types=["sklearn.tree._tree.Tree"]
         )
+
+        Path('reports').mkdir(exist_ok=True)
+    
+
+        # create a simple text artifact 
+        artifact = Path('reports/tracking_notes.txt')
+
+        artifact.write_text('First MLFlow tracking exercises')
+
+        mlflow.log_artifact(str(artifact))
+        
 
         # Display model information
         print("Run:", run_name)
