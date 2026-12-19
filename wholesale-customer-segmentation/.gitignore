@@ -11,7 +11,7 @@ __pycache_/
 mlruns/
 mlartifacts/
 mlflow.db
-mlflow.db-*
+mlflow.db*
 
 
 # Downloaded datasets
@@ -20,3 +20,10 @@ data/*
 
 # Environment variables
 .env
+
+# jupyter 
+,ipynb_checkpoints/
+
+# generated files 
+outputs/
+models/
